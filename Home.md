@@ -1,0 +1,2 @@
+Welcome to the 12_projectfile wiki!
+This Project  is an web application meticulously crafted using a combination of HTML, CSS, and JavaScript. This comprehensive project encompasses a dynamic home page, a seamless sign-up process, a secure login page, a user-friendly interface to effortlessly switch between note-taking and to-do list , an intuitive to-do list page, and a dedicated notes app webpage. With its elegant design and functionality, This empowers users to streamline their productivity and stay organized with ease.
